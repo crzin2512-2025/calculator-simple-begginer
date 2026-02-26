@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Calistoga&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <title>Calculator</title>
+</head>
+    <body>
+        <div class="container">
+            <h1>feito por: <a href="https://github.com/crzin2512-2025" target="_blank" rel="noopener noreferrer">cristian</a></h1>
+            <div class="calculator">
+                <input type="text" disabled id="display" value="">
+                <div class="box-buttons">
+                    <button class="clear">C</button>
+                    <button class="delete">del</button>
+                    <button class="result" onclick="calcular()">=</button>
+                    <button class="dividir" onclick="insetToDisplay('/')">/</button>
+                    <button class="multiplicar" onclick="insetToDisplay('*')">*</button>
+                    <button class="menos" onclick="insetToDisplay('-')">-</button>
+                    <button class="mais" onclick="insetToDisplay('+')">+</button>
+                    <button class="point" onclick="insetToDisplay('.')">.</button>
+                    <button class="num1" onclick="insetToDisplay('1')">1</button>
+                    <button class="num2" onclick="insetToDisplay('2')">2</button>
+                    <button class="num3" onclick="insetToDisplay('3')">3</button>
+                    <button class="num4" onclick="insetToDisplay('4')">4</button>
+                    <button class="num5" onclick="insetToDisplay('5')">5</button>
+                    <button class="num6" onclick="insetToDisplay('6')">6</button>
+                    <button class="num7" onclick="insetToDisplay('7')">7</button>
+                    <button class="num8" onclick="insetToDisplay('8')">8</button>
+                    <button class="num9" onclick="insetToDisplay('9')">9</button>
+                    <button class="num0" onclick="insetToDisplay('0')">0</button>
+                </div>
+            </div>
+        </div>
+    </body>
+    <script src="assets/js/script.js"></script>
+</html>

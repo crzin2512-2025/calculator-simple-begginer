@@ -1,0 +1,132 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", Arial, Helvetica, sans-serif;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    background-color: rgb(54, 54, 54);
+    overflow: hidden;
+}
+body h1{
+    font-size: 13px;
+    margin-bottom: 30px;
+    color: white;
+}
+body h1 a {
+    text-decoration: none;
+    color: white;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.calculator {
+    min-width: 350px;
+    height: 490px;
+    padding: 15px;
+    border-radius: 5px;
+    background-color: rgb(255, 255, 255);
+}
+
+#display {
+    width: 100%;
+    height: 50px;
+    font-size: 20px;
+    display: flex;
+    text-align: right;
+    padding: 0px 10px;
+    margin-bottom: 8px; 
+    background-color: rgb(228, 228, 228);
+    color: black;
+    border: none;
+    border-radius: 5px;
+}
+
+.box-buttons {
+    height: 88%;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-areas: 
+        "clear delete dividir multiplicar"
+        "num7 num8 num9 menos"
+        "num4 num5 num6 mais"
+        "num1 num2 num3 result"
+        "num0 num0 point result"
+    ;
+    gap: 5px;
+}
+
+.box-buttons button {
+    border-radius: 3px;
+    border: none;
+    font-size: 19px;
+    background-color: rgb(228, 228, 228);
+}
+.box-buttons button:hover {
+    background-color: #ccc;
+}
+
+.clear {
+    grid-area: clear;
+}
+.delete {
+    grid-area: delete;
+}
+.dividir {
+    grid-area: dividir;
+}
+.multiplicar {
+    grid-area: multiplicar;
+}
+.menos {
+    grid-area: menos;
+}
+.mais {
+    grid-area: mais;
+}
+.result {
+    grid-area: result;
+}
+.point {
+    grid-area: point;
+}
+.num1 {
+    grid-area: num1;
+}
+.num2 {
+    grid-area: num2;
+}
+.num3 {
+    grid-area: num3;
+}
+.num4 {
+    grid-area: num4;
+}
+.num5 {
+    grid-area: num5;
+}
+.num6 {
+    grid-area: num6;
+}
+.num7 {
+    grid-area: num7;
+}
+.num8 {
+    grid-area: num8;
+}
+.num9 {
+    grid-area: num9;
+}
+.num0 {
+    grid-area: num0;
+}
